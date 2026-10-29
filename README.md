@@ -32,16 +32,21 @@ adarsh@athlone:~$ ./focus.sh
 
 <div align="center">
 
-[![Adarsh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=adarsh6980&theme=github-compact&hide_border=true&bg_color=0d1117&color=39d353&line=39d353&point=f0f6fc)](https://github.com/adarsh6980)
+[![Adarsh's GitHub contribution chart](https://ghchart.rshah.org/39d353/adarsh6980)](https://github.com/adarsh6980)
 
 </div>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adarsh6980&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" alt="Adarsh's GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adarsh6980&theme=github_dark" alt="Adarsh's GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com/?user=adarsh6980&theme=github-dark-blue&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353" alt="Adarsh's GitHub streak" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarsh6980&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" alt="Top languages" />
+</div>
+
+<div align="center">
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adarsh6980&theme=github_dark" alt="Top languages by commit" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adarsh6980&theme=github_dark" alt="Top languages by repo" />
 
 </div>
 
