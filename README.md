@@ -1,200 +1,95 @@
-![Header](https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&h=300&fit=crop)
-
-<h1 align="center">
-  👋 Hey there, I'm Adarsh!
-</h1>
-
-<div align="center">
-  
-  ## 💫 *Coding with density, not volume* | *Chasing Infinity ♾*
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://adarsh6980-portfolio-api.azurewebsites.net/)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-ramakrishna-sd)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/adarsh6980)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adarsh6980)
-</div>
-
----
-
-## 🚀 About Me
-
-<img align="right" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop" width="300" style="margin-left: 20px; border-radius: 10px;" />
-
-I'm a passionate developer focused on building impactful solutions through **Machine Learning**, **AI**, and **Full-Stack Development**. I believe in writing code that's **dense with purpose** rather than volume – *every line matters*.
-
-🌟 Currently exploring the infinite possibilities at the intersection of:
-- 🤖 Artificial Intelligence & Machine Learning
-- 🌐 Full-Stack Web Development  
-- 📊 Data Science & Analytics
-- ☁️ Cloud Architecture & MLOps
-
----
-
-## 💻 Tech Stack & Skills
+<!-- ============================================================ -->
+<!--  Adarsh Ramakrishna — GitHub profile README                  -->
+<!--  Terminal-style layout, built from verified facts only.      -->
+<!--  Paste into the README.md of the adarsh6980/adarsh6980 repo. -->
+<!-- ============================================================ -->
 
 <div align="center">
 
-### 🛠️ Languages & Frameworks
-![Skills](https://skillicons.dev/icons?i=python,javascript,typescript,angular,react,nodejs,html,css,tensorflow,pytorch&perline=10)
-
-### 🔧 Tools & Technologies
-![Tools](https://skillicons.dev/icons?i=git,github,docker,aws,gcp,mongodb,postgresql,mysql,vscode,postman&perline=10)
-
-### ⭐ Core Specializations
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Web Development](https://img.shields.io/badge/Web_Development-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=ai&logoColor=white)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39D353&background=0D111700&center=true&vCenter=true&width=760&lines=%24+whoami;%24+Adarsh+Ramakrishna;%24+full-stack+engineer+%7C+angular+%C2%B7+.net+%C2%B7+node+%C2%B7+python)](https://github.com/adarsh6980)
 
 </div>
 
----
+```console
+adarsh@athlone:~$ whoami
+Adarsh Ramakrishna — Full-Stack Software Engineer
 
-## 🌟 Featured Projects
+adarsh@athlone:~$ cat profile.txt
+> 3+ years building production web applications
+> Product Design Engineer (Full-Stack) @ Resideo, Bangalore — Feb 2023 to Sep 2025
+> Full Stack Developer Intern @ Mersus Technology, Athlone — Jun to Aug 2026
+> MSc Software Design with AI — TUS Athlone, Class of 2026
+> Based in Athlone, Ireland
 
-<img align="left" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=300&h=200&fit=crop" width="280" style="margin-right: 20px; margin-bottom: 10px; border-radius: 10px;" />
-
-### 🎯 Showcase of Excellence
-
-Here are my flagship projects that demonstrate expertise across ML, AI, and Web Development:
-
-<br clear="all" />
-
-### 🔬 Machine Learning & AI Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🪐 <a href="https://github.com/adarsh6980/Exoplanet-prediction-NASA">Exoplanet Prediction (NASA)</a></h3>
-      <p>Predicting exoplanets using NASA data with advanced ML algorithms. Exploring the cosmos through data science!</p>
-      <p><strong>Tech:</strong> Python, Scikit-learn, Pandas, NumPy, ML Pipeline</p>
-      <a href="https://github.com/adarsh6980/Exoplanet-prediction-NASA">⭐ View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🏢 <a href="https://github.com/adarsh6980/Employee-Churn-Prediction-Decision-Tree-vs-KNN-Analysis">Employee Churn Prediction</a></h3>
-      <p>Decision Tree vs KNN Analysis for predicting employee attrition. Comprehensive ML classification study.</p>
-      <p><strong>Tech:</strong> Python, Decision Trees, KNN, Classification</p>
-      <a href="https://github.com/adarsh6980/Employee-Churn-Prediction-Decision-Tree-vs-KNN-Analysis">⭐ View Project →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🌊 <a href="https://github.com/adarsh6980/Sonar-Classification-Using-Logistic-Regression">Sonar Classification</a></h3>
-      <p>Classifying sonar signals using Logistic Regression. Distinguishing rocks from mines with precision.</p>
-      <p><strong>Tech:</strong> Python, Logistic Regression, Data Science</p>
-      <a href="https://github.com/adarsh6980/Sonar-Classification-Using-Logistic-Regression">⭐ View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🏠 <a href="https://github.com/adarsh6980/california-housing-prediction">California Housing Prediction</a></h3>
-      <p>Predicting housing prices using regression models. Real-world application of predictive analytics.</p>
-      <p><strong>Tech:</strong> Python, Regression, Data Analysis</p>
-      <a href="https://github.com/adarsh6980/california-housing-prediction">⭐ View Project →</a>
-    </td>
-  </tr>
-</table>
-
-### 🌐 Web Development & Full-Stack Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>⛅ <a href="https://github.com/adarsh6980/Angular-Weather-App-From-Scratch---Open-Weather-API-">Angular Weather App</a></h3>
-      <p>Built from scratch using OpenWeather API. Sleek, responsive weather application with real-time data updates.</p>
-      <p><strong>Tech:</strong> Angular, TypeScript, API Integration, Material Design</p>
-      <a href="https://github.com/adarsh6980/Angular-Weather-App-From-Scratch---Open-Weather-API-">⭐ View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🌾 <a href="https://github.com/adarsh6980/AgroCulture">AgroCulture</a></h3>
-      <p>Agricultural platform connecting farmers with resources and markets. Tech for social impact & sustainable growth.</p>
-      <p><strong>Tech:</strong> Full Stack, Web Development, Community Platform</p>
-      <a href="https://github.com/adarsh6980/AgroCulture">⭐ View Project →</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🎨 Tools & Tech Gallery
-
-<div align="center">
-
-**My Development Arsenal:**
-
-```
-🐍 Python      → Data Science, ML, Automation
-📘 TypeScript   → Type-safe Frontend Development
-⚡ JavaScript   → Interactive Web Experiences
-🅰️  Angular     → Powerful Web Applications
-⚛️  React       → Dynamic User Interfaces
-🟢 Node.js      → Backend & Server Development
-📦 Docker       → Containerization & DevOps
-☁️  AWS/GCP     → Cloud Infrastructure
-📊 TensorFlow   → Deep Learning & AI Models
-🔬 Scikit-learn → ML Algorithms & Pipelines
+adarsh@athlone:~$ ./focus.sh
+> Angular · .NET / ASP.NET Core · Node.js · Python · Azure
+> Applied AI: ML pipelines, LLM tooling, data-driven products
 ```
 
-</div>
-
 ---
 
-## 🌱 Current Focus
-
-<img align="right" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=250&fit=crop" width="250" style="margin-left: 20px; border-radius: 10px;" />
-
-- 🔭 **Working on:** Advanced ML/AI projects and innovative full-stack applications
-- 🌱 **Learning:** Cloud architectures, MLOps practices, and production-grade ML systems
-- 🤝 **Open to:** Collaborating on groundbreaking projects in AI, ML, and Web Development
-- 💡 **Exploring:** The intersection of AI and real-world problem solving
-- 🚀 **Building:** Solutions that make a meaningful impact
-
-<br clear="all" />
-
----
-
-## 💬 Let's Connect & Collaborate!
+### `$ ./contributions.sh`
 
 <div align="center">
 
-### 🎯 I'm Always Excited To:
+[![Adarsh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=adarsh6980&theme=github-compact&hide_border=true&bg_color=0d1117&color=39d353&line=39d353&point=f0f6fc)](https://github.com/adarsh6980)
 
-✨ Discuss innovative ideas and cutting-edge technologies  
-🚀 Collaborate on challenging projects  
-📚 Share knowledge and learn from the community  
-💼 Build solutions that create real-world impact  
-🤝 Network with fellow developers and innovators  
+</div>
 
----
+<div align="center">
 
-### 📬 Reach Out To Me:
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=adarsh6980&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" alt="Adarsh's GitHub stats" />
+<img height="170" src="https://streak-stats.demolab.com/?user=adarsh6980&theme=github-dark-blue&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353" alt="Adarsh's GitHub streak" />
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-ramakrishna-sd)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-FF5722?style=flat-square&logo=todoist&logoColor=white)](https://adarshstu.lovable.app/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/adarsh6980)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/adarsh6980)
-
----
-
-### 💻 Open For Discussions On:
-
-- 🤖 Machine Learning & AI Projects
-- 🌐 Full-Stack Development & Architecture
-- 📊 Data Science & Analytics
-- 🔄 Open Source Contributions
-- 💼 Tech Collaborations & Partnerships
-- 📈 Career Growth & Mentorship
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarsh6980&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" alt="Top languages" />
 
 </div>
 
 ---
 
+### `$ ls ./featured-projects`
+
+| Project | What it is |
+|---|---|
+| [**LocalDeploy**](https://github.com/adarsh6980/LocalDeploy) | CLI that turns a local Angular + ASP.NET Core project into a temporary deployed app — one command, shareable URL. |
+| [**Exoplanet Prediction — NASA**](https://github.com/adarsh6980/Exoplanet-prediction-NASA) | AI/ML platform that automates exoplanet discovery from NASA data — 81.6% model accuracy. Built for the NASA Space Apps Challenge 2025. |
+| [**Form Friend**](https://github.com/adarsh6980/form-friend) | Ireland bureaucracy co-pilot for international students — turns confusing official forms into guided, plain-language steps. |
+| [**My Portfolio**](https://github.com/adarsh6980/My-Portfolio) | Personal portfolio site and API — [live here](https://adarsh6980-portfolio-api.azurewebsites.net/). |
+
+---
+
+### `$ cat skills.txt`
+
 <div align="center">
 
-### ✨ *"Every line of code is a step towards infinity"* ✨
+**Languages & frameworks**
 
-**Building the future, one commit at a time**
+![Skills](https://skillicons.dev/icons?i=angular,dotnet,cs,nodejs,typescript,javascript,python&perline=7)
 
-![Profile Views](https://komarev.com/ghpvc/?username=adarsh6980&color=blueviolet&style=flat-square&label=Profile+Views)
+**Cloud, data & tools**
 
-⭐️ *Feel free to star my repositories if you find them helpful!*
+![Tools](https://skillicons.dev/icons?i=azure,postgres,mysql,docker,git,github,postman,vscode&perline=8)
+
+</div>
+
+---
+
+### `$ ./contact.sh`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logoColor=39d353)](https://adarsh6980-portfolio-api.azurewebsites.net/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353)](https://www.linkedin.com/in/adarsh-ramakrishna-sd)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=39d353)](https://leetcode.com/adarsh6980)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=39d353)](https://github.com/adarsh6980)
+
+</div>
+
+<div align="center">
+
+```console
+adarsh@athlone:~$ echo $STATUS
+"Open to full-time software engineering roles in Ireland"
+```
 
 </div>
