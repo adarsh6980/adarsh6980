@@ -59,7 +59,27 @@ adarsh@athlone:~$ ./focus.sh
 | [**LocalDeploy**](https://github.com/adarsh6980/LocalDeploy) | CLI that turns a local Angular + ASP.NET Core project into a temporary deployed app — one command, shareable URL. |
 | [**Exoplanet Prediction — NASA**](https://github.com/adarsh6980/Exoplanet-prediction-NASA) | AI/ML platform that automates exoplanet discovery from NASA data — 81.6% model accuracy. Built for the NASA Space Apps Challenge 2025. |
 | [**Form Friend**](https://github.com/adarsh6980/form-friend) | Ireland bureaucracy co-pilot for international students — turns confusing official forms into guided, plain-language steps. |
+| [**DocDrift**](https://github.com/adarsh6980/docdrift) | Finds documentation code snippets that no longer match the code, proposes fixes and checks them by re-running. Early prototype from the Nebius x NVIDIA hackathon build. |
 | [**My Portfolio**](https://github.com/adarsh6980/My-Portfolio) | Personal portfolio site and API — [live here](https://adarsh6980-portfolio-api.azurewebsites.net/). |
+
+---
+
+### `$ ./open-source.sh`
+
+Docs and bug-fix pull requests to open-source projects.
+
+**Merged**
+
+- [xunit.net #21](https://github.com/xunit/xunit.net/pull/21) - Add extensibility overview doc for v3
+- [ASP.NET Core docs #37737](https://github.com/dotnet/AspNetCore.Docs/pull/37737) - RHEL steps for trusting the dev certificate
+- [.NET docs #56245](https://github.com/dotnet/docs/pull/56245), [#56247](https://github.com/dotnet/docs/pull/56247), [#56288](https://github.com/dotnet/docs/pull/56288), [#56406](https://github.com/dotnet/docs/pull/56406), [#56425](https://github.com/dotnet/docs/pull/56425) - tutorial, Orleans, SYSLIB1219 and C# struct doc fixes
+- [Uno Platform #24854](https://github.com/unoplatform/uno/pull/24854) - Vulkan backend selection docs
+
+**Open**
+
+- [Uno Platform #24631](https://github.com/unoplatform/uno/pull/24631) - ICommand DependencyProperty docs example
+- [Uno Platform #24632](https://github.com/unoplatform/uno/pull/24632) - PipsPager test fix
+- [crewAI #8396](https://github.com/crewAIInc/crewAI/pull/8396), [#8446](https://github.com/crewAIInc/crewAI/pull/8446), [#9059](https://github.com/crewAIInc/crewAI/pull/9059) - bug fixes
 
 ---
 
